@@ -1,0 +1,179 @@
+.footerWrap {
+  width: 100%;
+  background: #ffffff;
+  border-top: 1px solid #E2E8F0;
+}
+
+.footer {
+  max-width: 1320px;
+  min-height: 64px;
+  margin: 0 auto;
+  padding: 10px 45px;
+  display: grid;
+  grid-template-columns: 1fr 2.65fr 0.9fr 0.74fr 0.9fr;
+  align-items: center;
+  gap: 14px;
+  color: #0E1F2F;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logoMark {
+  position: relative;
+  width: 34px;
+  height: 31px;
+  transform: scale(0.78);
+  transform-origin: left center;
+  flex-shrink: 0;
+}
+
+.logoMark i {
+  position: absolute;
+  width: 13px;
+  height: 29px;
+  border-radius: 8px 3px;
+  background: linear-gradient(150deg, #BCEE44, #A7EB32);
+color:#0E1F2F;}
+
+.logoMark i:first-child {
+  left: 4px;
+  transform: skewY(34deg);
+}
+
+.logoMark i:last-child {
+  right: 4px;
+  transform: skewY(-34deg);
+  background: linear-gradient(150deg, #A7EB32, #A7EB32);
+color:#0E1F2F;}
+
+.logo b {
+  display: block;
+  font-size: 15px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  color: #0E1F2F;
+}
+
+.logo small {
+  display: block;
+  margin-top: 4px;
+  color: #646778;
+  font-size: 6.5px;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.nav a,
+.contactLink {
+  font-size: 8px;
+  font-weight: 600;
+  color: #0E1F2F;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.nav a:hover,
+.contactLink:hover {
+  color: #166534;
+}
+
+.contactLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.credit {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.credit small {
+  font-size: 6.5px;
+  color: #55586b;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.credit b {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0E1F2F;
+  display: inline-flex;
+  align-items: center;
+}
+
+.credit i {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 18px;
+  border-radius: 8px 4px;
+  background: #A7EB32;
+  color:#0E1F2F;
+  font-style: normal;
+  font-size: 10px;
+  font-weight: 800;
+  margin-right: 5px;
+}
+
+@media (max-width: 1080px) {
+  .footer {
+    padding: 14px 28px;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 12px;
+  }
+
+  .nav {
+    grid-column: 1 / -1;
+    order: 2;
+    justify-content: center;
+  }
+
+  .credit {
+    text-align: right;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer {
+    grid-template-columns: 1fr;
+    padding: 18px 20px;
+    text-align: center;
+    justify-items: center;
+    gap: 12px;
+  }
+
+  .logoMark {
+    transform-origin: center;
+  }
+
+  .nav {
+    justify-content: center;
+    gap: 10px 14px;
+  }
+
+  .nav a,
+  .contactLink {
+    font-size: 10.5px;
+  }
+
+  .credit {
+    text-align: center;
+  }
+}
