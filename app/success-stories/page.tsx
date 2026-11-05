@@ -605,7 +605,6 @@ function SuccessFooter() {
 export default function SuccessStoriesPage() {
   return (
     <main className={styles.page}>
-      <SuccessHeader />
       <HeroSection />
       <SuccessAtGlance />
       <CustomerSuccessStories />

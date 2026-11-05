@@ -7,6 +7,7 @@ import styles from "./order-management.module.css";
 import FeatureDropdown from "../../components/FeatureDropdown";
 import SolutionDropdown from "../../components/SolutionDropdown";
 import SiteFooter from "../../components/SiteFooter";
+import FeatureWebMockup from "../../components/FeatureWebMockup";
 import OrderSectionNav from "./OrderSectionNav";
 
 type IconName = "home" | "calendar" | "arrow" | "cart" | "truck" | "refresh" | "user" | "card" | "box" | "undo" | "list" | "bell" | "users" | "clock" | "coins" | "chart" | "monitor" | "phone" | "mail" | "check" | "search" | "eye";
@@ -49,7 +50,7 @@ const orders=[
   {id:"#ORD-10456",name:"Farhana Akter",amount:"৳7,980",status:"Processing",date:"Jan 25, 2026",tone:"yellow"},
 ];
 
-function OrderDashboard(){return <div className={styles.generatedMockup}><Image src="/images/mockups/order-fulfillment-web-mobile.png" width={1672} height={940} sizes="(max-width: 820px) 100vw, 52vw" alt="Nirbhor AI Order Fulfillment dashboard on laptop and mobile" priority/></div>}
+function OrderDashboard(){return <div className={styles.generatedMockup}><Image src="/images/mockups/order-fulfillment-devices-transparent.png" width={1672} height={940} sizes="(max-width: 820px) 100vw, 52vw" alt="Nirbhor AI Order Fulfillment dashboard on laptop and mobile" priority/></div>}
 
 function Hero(){return <section className={styles.hero}><div className={styles.heroInner}><div className={styles.heroCopy}><div className={styles.breadcrumb}><Icon name="home" size={12}/><Link href="/features">Features</Link><span>›</span><b>Order Management</b></div><span className={styles.pill}>Feature</span><h1>Order Management</h1><p>Turn customer conversations into organized orders, track every step, and deliver a smooth sales experience.</p><ul>{["Capture orders from chat automatically","Track, update, and manage order status","Keep your sales and delivery in one place"].map(item=><li key={item}><i><Icon name="check" size={13}/></i>{item}</li>)}</ul><div className={styles.heroButtons}><Link href="/contact">Start 7-Day Free Trial<Icon name="arrow" size={16}/></Link><a href="https://wa.me/8801537570379"><Icon name="calendar" size={16}/>Book a Demo</a></div></div><OrderDashboard/></div></section>}
 
@@ -58,6 +59,6 @@ const benefitCards:[IconName,string,string][]=[["chart","Stay Organized","Manage
 
 function ManagementPanel(){return <section className={styles.management}><div className={styles.container}><header className={styles.sectionTitle}><h2>Complete Order Management for Social Commerce</h2><p>Manage orders from Facebook, Messenger, and Instagram in one smart and simple system.</p></header><div className={styles.managementGrid}><OrderSectionNav active="management"/><div className={styles.featurePanel}><header><h2>Everything You Need to <em>Manage Orders</em></h2><p>Automate, organize, and track orders from a single, powerful dashboard.</p></header><div className={styles.featureGrid}>{featureCards.map(([icon,title,copy])=><article key={title}><Icon name={icon} size={31}/><div><h3>{title}</h3><p>{copy}</p></div></article>)}</div></div></div><header className={styles.benefitTitle}><h2>Business Benefits</h2></header><div className={styles.benefits}>{benefitCards.map(([icon,title,copy])=><article key={title}><i><Icon name={icon} size={30}/></i><div><h3>{title}</h3><p>{copy}</p></div></article>)}</div></div></section>}
 
-function Bottom(){return <><div className={styles.container}><section className={styles.cta}><div className={styles.ctaImage}><Image src="/images/dashboard-laptop.png" width={290} height={165} alt="Nirbhor AI order dashboard"/></div><div><h2>Ready to Manage Your Orders Smarter?</h2><p>Start your 7-day free trial and experience a faster, smoother, and more organized order management process.</p></div><div className={styles.ctaActions}><Link href="/contact"><Icon name="calendar" size={15}/>Start 7-Day Free Trial<Icon name="arrow" size={15}/></Link><a href="https://wa.me/8801537570379"><Icon name="monitor" size={16}/>Book a Demo</a></div></section></div><SiteFooter/></>}
+function Bottom(){return <><div className={styles.container}><section className={styles.cta}><div className={styles.ctaImage}><FeatureWebMockup src="/images/mockups/order-fulfillment-web-laptop.png" alt="Order Fulfillment dashboard shown on a laptop"/></div><div><h2>Ready to Manage Your Orders Smarter?</h2><p>Start your 7-day free trial and experience a faster, smoother, and more organized order management process.</p></div><div className={styles.ctaActions}><Link href="/contact"><Icon name="calendar" size={15}/>Start 7-Day Free Trial<Icon name="arrow" size={15}/></Link><a href="https://wa.me/8801537570379"><Icon name="monitor" size={16}/>Book a Demo</a></div></section></div><SiteFooter/></>}
 
-export default function OrderManagementPage(){return <main className={styles.page}><Header/><Hero/><ManagementPanel/><Bottom/></main>}
+export default function OrderManagementPage(){return <main className={styles.page}><Hero/><ManagementPanel/><Bottom/></main>}

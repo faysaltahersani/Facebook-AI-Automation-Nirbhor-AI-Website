@@ -491,6 +491,14 @@ function OfficeMapCard() {
   return (
     <div className={styles.officeCard} id="office-map">
       <div className={styles.mapBox}>
+        <iframe
+          className={styles.mapFrame}
+          title="Desh-IT BD office location on Google Maps"
+          src="https://www.google.com/maps?q=Desh-IT%20BD%2C%20House%20D%2F36%2C%20Block%20E%2C%20Lalmatia%2C%20Dhaka-1207&output=embed"
+          loading="lazy"
+          allowFullScreen
+          referrerPolicy="no-referrer-when-downgrade"
+        />
         <svg
           className={styles.mapSvg}
           viewBox="0 0 460 222"
@@ -772,7 +780,6 @@ function ContactFooter() {
 export default function ContactPage() {
   return (
     <main className={styles.page}>
-      <ContactHeader />
       <ContactHero />
       <QuickContactCards />
 

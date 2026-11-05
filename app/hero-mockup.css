@@ -18,19 +18,8 @@
 }
 
 .hero-product-mockup {
+  position: relative;
+  z-index: 1;
   border-radius: 0;
-  -webkit-mask-image: radial-gradient(
-    ellipse 96% 92% at 50% 50%,
-    #000 0 62%,
-    rgba(0, 0, 0, 0.94) 74%,
-    rgba(0, 0, 0, 0.5) 86%,
-    transparent 100%
-  );
-  mask-image: radial-gradient(
-    ellipse 96% 92% at 50% 50%,
-    #000 0 62%,
-    rgba(0, 0, 0, 0.94) 74%,
-    rgba(0, 0, 0, 0.5) 86%,
-    transparent 100%
-  );
+  object-fit: contain;
 }

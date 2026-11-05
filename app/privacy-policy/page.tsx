@@ -465,8 +465,6 @@ export default function PrivacyPolicyPage() {
 
   return (
     <div className={styles.page}>
-      <PrivacyHeader />
-
       <main>
         <section className={styles.hero}>
           <div className={styles.heroInner}>

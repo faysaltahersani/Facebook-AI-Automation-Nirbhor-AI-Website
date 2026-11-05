@@ -432,7 +432,6 @@ function AboutFooter() {
 export default function AboutPage() {
   return (
     <div className={styles.page}>
-      <AboutHeader />
       <main>
         <AboutHero />
         <AboutStatsStrip />

@@ -221,8 +221,6 @@ function AnalyticsCtaIllustration() {
 export default function SolutionsByGoalPage() {
   return (
     <main className={styles.page}>
-      <SolutionHeader />
-
       <section className={styles.hero}>
         <div className={styles.heroInner}>
           <div className={styles.heroCopy}>

@@ -1014,7 +1014,6 @@ export default function FaqPage() {
 
   return (
     <div className={styles.page}>
-      <FaqHeader />
       <main>
         <FaqHero
           query={searchQuery}

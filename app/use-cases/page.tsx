@@ -905,7 +905,6 @@ function UseCasesFooter() {
 export default function UseCasesPage() {
   return (
     <div className={styles.page}>
-      <UseCasesHeader />
       <main>
         <UseCasesHero />
         <IndustryBenefitSection />

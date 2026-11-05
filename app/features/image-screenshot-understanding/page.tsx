@@ -6,6 +6,7 @@ import { useState, type ReactNode } from "react";
 import styles from "./detail.module.css";
 import FeatureDropdown from "../../components/FeatureDropdown";
 import SiteFooter from "../../components/SiteFooter";
+import FeatureWebMockup from "../../components/FeatureWebMockup";
 import SolutionDropdown from "../../components/SolutionDropdown";
 
 type IconName = "home" | "calendar" | "arrow" | "image" | "cart" | "layers" | "tag" | "bolt" | "check" | "chart" | "users" | "clock" | "coins" | "monitor" | "phone" | "mail";
@@ -49,7 +50,7 @@ function Header() {
 }
 
 function PhonePreview() {
-  return <div className={styles.generatedMockup}><Image src="/images/mockups/inventory-management-web-mobile.png" width={1672} height={940} sizes="(max-width: 820px) 100vw, 50vw" alt="Nirbhor AI Inventory Management dashboard on laptop and mobile" priority/></div>;
+  return <div className={styles.generatedMockup}><Image src="/images/mockups/inventory-management-devices-transparent.png" width={1672} height={940} sizes="(max-width: 820px) 100vw, 50vw" alt="Nirbhor AI Inventory Management dashboard on laptop and mobile" priority/></div>;
 }
 
 function Hero() {
@@ -100,12 +101,12 @@ function ExampleAndBenefits() {
 function Bottom() {
   return <>
     <div className={styles.container}>
-      <section className={styles.cta}><div className={styles.ctaImage}><Image src="/images/dashboard-laptop.png" width={290} height={165} alt="Nirbhor AI dashboard in action"/></div><div><h2>See It in Action</h2><p>Try the image/screenshot understanding feature with a 7-day free trial and see how it boosts your sales.</p></div><div className={styles.ctaActions}><Link href="/contact"><Icon name="calendar" size={15}/>Start 7-Day Free Trial<Icon name="arrow" size={15}/></Link><a href="https://wa.me/8801537570379"><Icon name="monitor" size={16}/>Book a Demo</a></div></section>
+      <section className={styles.cta}><div className={styles.ctaImage}><FeatureWebMockup src="/images/mockups/inventory-management-web-laptop.png" alt="Inventory Management dashboard shown on a laptop"/></div><div><h2>See It in Action</h2><p>Try the image/screenshot understanding feature with a 7-day free trial and see how it boosts your sales.</p></div><div className={styles.ctaActions}><Link href="/contact"><Icon name="calendar" size={15}/>Start 7-Day Free Trial<Icon name="arrow" size={15}/></Link><a href="https://wa.me/8801537570379"><Icon name="monitor" size={16}/>Book a Demo</a></div></section>
     </div>
     <SiteFooter/>
   </>;
 }
 
 export default function ImageScreenshotUnderstandingPage() {
-  return <main className={styles.page}><Header/><Hero/><CapabilitySection/><ExampleAndBenefits/><Bottom/></main>;
+  return <main className={styles.page}><Hero/><CapabilitySection/><ExampleAndBenefits/><Bottom/></main>;
 }
