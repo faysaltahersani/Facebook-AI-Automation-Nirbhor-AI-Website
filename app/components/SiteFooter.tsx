@@ -7,7 +7,7 @@ const footerLinks = [
   { label: "Solutions", href: "/solutions" },
   { label: "Use Cases", href: "/use-cases" },
   { label: "Success Stories", href: "/success-stories" },
-  { label: "Pricing", href: "/contact" },
+  { label: "Pricing", href: "/pricing" },
   { label: "Contact", href: "/contact" },
   { label: "FAQ", href: "/faq" },
   { label: "Privacy Policy", href: "/privacy-policy" },
