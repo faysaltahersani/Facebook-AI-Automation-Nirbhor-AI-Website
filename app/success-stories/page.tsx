@@ -165,8 +165,9 @@ const caseStudies: CaseStudy[] = [
     photoAlt: "Rahat Ahmed, Founder of TrendStyle BD",
     quote: (
       <>
-        &ldquo;Nirbhor AI handles 90% of our customer queries automatically. We&rsquo;ve reduced our
-        moderator team from 15 to just 2 and our orders have increased significantly.&rdquo;
+        &ldquo;Nirbhor AI handles 90% of our customer queries automatically.
+        We&rsquo;ve reduced our moderator team from 15 to just 2 and our orders
+        have increased significantly.&rdquo;
       </>
     ),
     authorName: "— Rahat Ahmed",
@@ -192,8 +193,9 @@ const caseStudies: CaseStudy[] = [
     photoAlt: "Nabila Islam, CEO of GlowCare Cosmetics",
     quote: (
       <>
-        &ldquo;Customer response is now instant, accurate, and personalized. Our customers love the
-        fast support, and our conversion rate has improved by <strong>4X.</strong>&rdquo;
+        &ldquo;Customer response is now instant, accurate, and personalized. Our
+        customers love the fast support, and our conversion rate has improved by{" "}
+        <strong>4X.</strong>&rdquo;
       </>
     ),
     authorName: "— Nabila Islam",
@@ -219,8 +221,9 @@ const caseStudies: CaseStudy[] = [
     photoAlt: "Fahim Chowdhury, Owner of TechZone BD",
     quote: (
       <>
-        &ldquo;We used to miss many leads during peak hours. With Nirbhor AI, every comment and
-        message gets an instant reply, and we never lose a potential customer anymore.&rdquo;
+        &ldquo;We used to miss many leads during peak hours. With Nirbhor AI,
+        every comment and message gets an instant reply, and we never lose a
+        potential customer anymore.&rdquo;
       </>
     ),
     authorName: "— Fahim Chowdhury",
@@ -262,12 +265,19 @@ function SuccessHeader() {
     <header className={styles.header}>
       <div className={styles.headerInner}>
         <Logo />
-        <nav className={`${styles.nav} ${open ? styles.navOpen : ""}`} aria-label="Primary navigation">
+        <nav
+          className={`${styles.nav} ${open ? styles.navOpen : ""}`}
+          aria-label="Primary navigation"
+        >
           <Link href="/">Home</Link>
           <FeatureDropdown />
           <SolutionDropdown />
           <Link href="/use-cases">Use Cases</Link>
-          <Link className={styles.navActive} href="/success-stories" aria-current="page">
+          <Link
+            className={styles.navActive}
+            href="/success-stories"
+            aria-current="page"
+          >
             Success Stories
           </Link>
           <Link href="/about">About Us</Link>
@@ -311,10 +321,36 @@ function BusinessImpactCard() {
       <div className={styles.impactChartCol}>
         <h3>Business Impact</h3>
         <small>(After Using Nirbhor AI)</small>
-        <svg className={styles.impactChartSvg} viewBox="0 0 185 112" fill="none" aria-hidden="true">
-          <line x1="12" y1="30" x2="172" y2="30" stroke="#F8FCFB" strokeWidth="1" />
-          <line x1="12" y1="58" x2="172" y2="58" stroke="#F8FCFB" strokeWidth="1" />
-          <line x1="12" y1="86" x2="172" y2="86" stroke="#F8FCFB" strokeWidth="1" />
+        <svg
+          className={styles.impactChartSvg}
+          viewBox="0 0 185 112"
+          fill="none"
+          aria-hidden="true"
+        >
+          <line
+            x1="12"
+            y1="30"
+            x2="172"
+            y2="30"
+            stroke="#F8FCFB"
+            strokeWidth="1"
+          />
+          <line
+            x1="12"
+            y1="58"
+            x2="172"
+            y2="58"
+            stroke="#F8FCFB"
+            strokeWidth="1"
+          />
+          <line
+            x1="12"
+            y1="86"
+            x2="172"
+            y2="86"
+            stroke="#F8FCFB"
+            strokeWidth="1"
+          />
           <rect x="20" y="76" width="22" height="28" rx="4" fill="#F3FCF9" />
           <rect x="56" y="64" width="22" height="40" rx="4" fill="#DFF9D5" />
           <rect x="92" y="48" width="22" height="56" rx="4" fill="#166534" />
@@ -368,8 +404,9 @@ function HeroSection() {
             <span>Nirbhor AI</span>
           </h1>
           <p>
-            See how e-commerce brands are increasing sales, reducing support costs, and handling
-            thousands of customer conversations automatically.
+            See how e-commerce brands are increasing sales, reducing support
+            costs, and handling thousands of customer conversations
+            automatically.
           </p>
           <div className={styles.heroChecks}>
             {checks.map((item) => (
@@ -499,8 +536,8 @@ function CustomerSuccessStories() {
         <header className={styles.sectionHeader}>
           <h2>Customer Success Stories</h2>
           <p>
-            How businesses are growing faster, saving costs, and serving customers better with
-            Nirbhor AI.
+            How businesses are growing faster, saving costs, and serving
+            customers better with Nirbhor AI.
           </p>
         </header>
 
@@ -520,73 +557,32 @@ function BottomCtaSection() {
       <div className={styles.container}>
         <div className={styles.ctaBanner}>
           <div className={styles.ctaLaptopWrap}>
-            <span className={styles.sparkleStar} aria-hidden="true">
-              ✦
-            </span>
-            <div className={styles.ctaLaptopScreen}>
-              <aside className={styles.ctaLaptopSide}>
-                <b>
-                  <i>N</i>Nirbhor AI
-                </b>
-                <span>Dashboard</span>
-                <span>Conversations</span>
-                <span>Orders</span>
-                <span>Customers</span>
-                <span>Analytics</span>
-              </aside>
-              <div className={styles.ctaLaptopMain}>
-                <div className={styles.ctaMiniStats}>
-                  <div>
-                    <strong>2.50M</strong>
-                    <small>Chats Handled</small>
-                  </div>
-                  <div>
-                    <strong>3.8X</strong>
-                    <small>Order Growth</small>
-                  </div>
-                  <div>
-                    <strong>87%</strong>
-                    <small>Cost Saved</small>
-                  </div>
-                </div>
-                <div className={styles.ctaChartCard}>
-                  <small>Revenue Growth</small>
-                  <svg viewBox="0 0 180 62" fill="none" aria-hidden="true">
-                    <path
-                      d="M4 54 32 45 60 47 90 34 118 36 146 21 176 8v50H4Z"
-                      fill="url(#ctaAreaFill)"
-                    />
-                    <path
-                      d="M4 54 32 45 60 47 90 34 118 36 146 21 176 8"
-                      stroke="#166534"
-                      strokeWidth="2.4"
-                      strokeLinecap="round"
-                    />
-                    <defs>
-                      <linearGradient id="ctaAreaFill" x1="90" y1="8" x2="90" y2="58" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#A7EB32" stopOpacity="0.42" />
-                        <stop offset="1" stopColor="#A7EB32" stopOpacity="0.03" />
-                      </linearGradient>
-                    </defs>
-                  </svg>
-                </div>
-              </div>
-            </div>
-            <div className={styles.ctaLaptopBase} />
+            <Image
+              className={styles.ctaMockupImage}
+              src="/images/mockups/success-analytics-laptop-v2.png"
+              width={1983}
+              height={793}
+              sizes="(max-width: 760px) 86vw, 330px"
+              alt="Nirbhor AI revenue growth analytics dashboard shown on a laptop"
+            />
           </div>
 
           <div className={styles.ctaCopy}>
             <h2>Be Our Next Success Story</h2>
             <p>
-              Automate your customer conversations, increase orders, and reduce operational costs —
-              just like hundreds of other growing businesses.
+              Automate your customer conversations, increase orders, and reduce
+              operational costs — just like hundreds of other growing
+              businesses.
             </p>
             <div className={styles.ctaButtons}>
               <Link className={styles.ctaOutlineBtn} href="/contact">
                 <Icon name="calendar" size={15} />
                 Start 7-Day Free Trial
               </Link>
-              <a className={styles.ctaWhiteBtn} href="https://wa.me/8801537570379">
+              <a
+                className={styles.ctaWhiteBtn}
+                href="https://wa.me/8801537570379"
+              >
                 Book a Demo
                 <Icon name="arrow" size={15} />
               </a>

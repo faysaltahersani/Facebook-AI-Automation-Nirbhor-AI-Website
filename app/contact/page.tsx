@@ -217,7 +217,10 @@ function ContactHeader() {
     <header className={styles.header}>
       <div className={styles.headerInner}>
         <Logo />
-        <nav className={`${styles.nav} ${open ? styles.navOpen : ""}`} aria-label="Primary navigation">
+        <nav
+          className={`${styles.nav} ${open ? styles.navOpen : ""}`}
+          aria-label="Primary navigation"
+        >
           <Link href="/">Home</Link>
           <FeatureDropdown />
           <SolutionDropdown />
@@ -255,7 +258,11 @@ function ContactHeader() {
 }
 
 function ContactHero() {
-  const heroChecks = ["Expert Consultation", "Demo & Setup Support", "Quick Response"];
+  const heroChecks = [
+    "Expert Consultation",
+    "Demo & Setup Support",
+    "Quick Response",
+  ];
   const helpActions: { icon: IconName; label: string }[] = [
     { icon: "chat", label: "Ask about features" },
     { icon: "calendar", label: "Book a live demo" },
@@ -274,8 +281,8 @@ function ContactHero() {
             <span>Our Team</span>
           </h1>
           <p>
-            Have questions, need a demo, or want to learn how Nirbhor AI can grow your business? Our
-            team is here to help you anytime.
+            Have questions, need a demo, or want to learn how Nirbhor AI can
+            grow your business? Our team is here to help you anytime.
           </p>
           <ul className={styles.heroCheckList}>
             {heroChecks.map((item) => (
@@ -301,7 +308,10 @@ function ContactHero() {
             />
           </div>
 
-          <aside className={styles.needHelpCard} aria-label="Online team support options">
+          <aside
+            className={styles.needHelpCard}
+            aria-label="Online team support options"
+          >
             <div className={styles.needHelpHeader}>
               <span className={styles.agentOnlineAvatar}>
                 <Icon name="headset" size={17} />
@@ -384,7 +394,9 @@ function MessageFormCard() {
   return (
     <div className={styles.formCard}>
       <h2>Send Us a Message</h2>
-      <p className={styles.formSubtitle}>Tell us about your business and how we can help.</p>
+      <p className={styles.formSubtitle}>
+        Tell us about your business and how we can help.
+      </p>
 
       <form className={styles.form} onSubmit={handleSubmit}>
         <div className={styles.fieldRow}>
@@ -474,7 +486,8 @@ function MessageFormCard() {
         {submitted && (
           <div className={styles.successNotice} role="status">
             <Icon name="check" size={16} />
-            Thank you! Your message has been sent to our team. We will get back to you shortly.
+            Thank you! Your message has been sent to our team. We will get back
+            to you shortly.
           </div>
         )}
 
@@ -540,7 +553,14 @@ function OfficeMapCard() {
           </text>
 
           {/* Map Pin Shadow & Marker */}
-          <ellipse cx="222" cy="144" rx="11" ry="4" fill="#166534" opacity="0.24" />
+          <ellipse
+            cx="222"
+            cy="144"
+            rx="11"
+            ry="4"
+            fill="#166534"
+            opacity="0.24"
+          />
           <path
             d="M222 142s14-13.5 14-24a14 14 0 1 0-28 0c0 10.5 14 24 14 24Z"
             fill="#166534"
@@ -567,7 +587,14 @@ function OfficeMapCard() {
             DeshIT-BD
           </text>
           <defs>
-            <linearGradient id="pinPillGrad" x1="208" y1="68" x2="312" y2="100" gradientUnits="userSpaceOnUse">
+            <linearGradient
+              id="pinPillGrad"
+              x1="208"
+              y1="68"
+              x2="312"
+              y2="100"
+              gradientUnits="userSpaceOnUse"
+            >
               <stop stopColor="#A7EB32" />
               <stop offset="1" stopColor="#A7EB32" />
             </linearGradient>
@@ -634,7 +661,14 @@ function FaqVisualIllustration() {
       fill="none"
       aria-hidden="true"
     >
-      <ellipse cx="188" cy="212" rx="135" ry="20" fill="#F3FCF9" opacity="0.65" />
+      <ellipse
+        cx="188"
+        cy="212"
+        rx="135"
+        ry="20"
+        fill="#F3FCF9"
+        opacity="0.65"
+      />
       <circle cx="190" cy="126" r="95" fill="#F8FCFB" opacity="0.6" />
 
       {/* Angled Laptop Screen */}
@@ -646,7 +680,14 @@ function FaqVisualIllustration() {
       />
       {/* Brand inside Laptop */}
       <rect x="158" y="118" width="20" height="20" rx="5" fill="#fff" />
-      <text x="168" y="132" textAnchor="middle" fill="#166534" fontSize="12" fontWeight="900">
+      <text
+        x="168"
+        y="132"
+        textAnchor="middle"
+        fill="#166534"
+        fontSize="12"
+        fontWeight="900"
+      >
         N
       </text>
       <text x="185" y="133" fill="#ffffff" fontSize="16" fontWeight="800">
@@ -654,19 +695,30 @@ function FaqVisualIllustration() {
       </text>
 
       {/* Laptop Metallic Base */}
-      <path
-        d="M66 196h222l-18 11H84l-18-11Z"
-        fill="url(#faqBaseGrad)"
-      />
+      <path d="M66 196h222l-18 11H84l-18-11Z" fill="url(#faqBaseGrad)" />
 
       {/* Top-Left Floating Chat Bubble */}
-      <rect x="78" y="54" width="66" height="42" rx="11" fill="url(#bubblePurple)" />
+      <rect
+        x="78"
+        y="54"
+        width="66"
+        height="42"
+        rx="11"
+        fill="url(#bubblePurple)"
+      />
       <path d="m94 96 10-8h-12l2 8Z" fill="#166534" />
       <circle cx="96" cy="75" r="3.5" fill="#fff" />
       <rect x="106" y="73" width="22" height="4" rx="2" fill="#F3FCF9" />
 
       {/* Top-Right Floating Headset Support Bubble */}
-      <rect x="274" y="42" width="58" height="48" rx="13" fill="url(#bubblePurple)" />
+      <rect
+        x="274"
+        y="42"
+        width="58"
+        height="48"
+        rx="13"
+        fill="url(#bubblePurple)"
+      />
       <path d="m286 90 10-7h-12l2 7Z" fill="#166534" />
       <path
         d="M292 68v-2a11 11 0 0 1 22 0v2"
@@ -678,11 +730,25 @@ function FaqVisualIllustration() {
       <rect x="312" y="66" width="5" height="9" rx="2.5" fill="#fff" />
 
       <defs>
-        <linearGradient id="faqScreenGrad" x1="120" y1="66" x2="288" y2="190" gradientUnits="userSpaceOnUse">
+        <linearGradient
+          id="faqScreenGrad"
+          x1="120"
+          y1="66"
+          x2="288"
+          y2="190"
+          gradientUnits="userSpaceOnUse"
+        >
           <stop stopColor="#166534" />
           <stop offset="1" stopColor="#0E1F2F" />
         </linearGradient>
-        <linearGradient id="faqBaseGrad" x1="66" y1="196" x2="288" y2="207" gradientUnits="userSpaceOnUse">
+        <linearGradient
+          id="faqBaseGrad"
+          x1="66"
+          y1="196"
+          x2="288"
+          y2="207"
+          gradientUnits="userSpaceOnUse"
+        >
           <stop stopColor="#F3FCF9" />
           <stop offset="0.5" stopColor="#F8FCFB" />
           <stop offset="1" stopColor="#64748B" />
@@ -693,6 +759,19 @@ function FaqVisualIllustration() {
         </linearGradient>
       </defs>
     </svg>
+  );
+}
+
+function FaqDeviceMockup() {
+  return (
+    <Image
+      className={styles.faqLaptopMockup}
+      src="/images/mockups/contact-faq-laptop-v2.png"
+      width={1536}
+      height={1024}
+      sizes="(max-width: 760px) 88vw, 34vw"
+      alt="Nirbhor AI customer support and FAQ dashboard shown on a laptop"
+    />
   );
 }
 
@@ -736,7 +815,7 @@ function FaqSection() {
           </div>
 
           <div className={styles.faqVisualWrap}>
-            <FaqVisualIllustration />
+            <FaqDeviceMockup />
           </div>
         </div>
       </div>
@@ -752,8 +831,8 @@ function ContactCtaSection() {
           <div className={styles.ctaCopy}>
             <h2>Ready to Automate Your Sales?</h2>
             <p>
-              Start your 7-day free trial today and see how Nirbhor AI can increase orders, reduce
-              costs, and save your team&rsquo;s time.
+              Start your 7-day free trial today and see how Nirbhor AI can
+              increase orders, reduce costs, and save your team&rsquo;s time.
             </p>
           </div>
 
@@ -762,7 +841,10 @@ function ContactCtaSection() {
               Start 7-Day Free Trial
               <Icon name="arrow" size={14} />
             </Link>
-            <a className={styles.ctaOutlineBtn} href="https://wa.me/8801537570379">
+            <a
+              className={styles.ctaOutlineBtn}
+              href="https://wa.me/8801537570379"
+            >
               <Icon name="monitor" size={15} />
               Book a Demo
             </a>
